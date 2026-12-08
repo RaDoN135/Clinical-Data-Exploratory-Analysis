@@ -1,58 +1,67 @@
-# 🩺 EDA Project – Clinical Data Analysis
+<div align="center">
 
-This project presents a comprehensive **Exploratory Data Analysis (EDA)** pipeline for clinical datasets, using Python and open-source tools. The analysis aims to clean, explore, and structure the data for future modeling tasks such as disease prediction or survival analysis.
+# Clinical Data Analytics | Exploratory Analysis
 
----
+**Data quality, statistical exploration and preparation for clinical machine learning**
 
-## 📌 Key Steps Included:
-- ✅ Data profiling and numeric summary (Sweetviz, pandas)
-- ✅ Handling missing values (MCAR/MNAR analysis, imputation)
-- ✅ Outlier detection (IQR-based, visual)
-- ✅ Correlation analysis between variables
-- ✅ Distribution comparisons across groups
-- ✅ Feature selection using statistical tests (Chi-square, T-test, correlation)
-- ✅ Visuals: heatmaps, boxplots, scatterplots
-- ✅ Final structured dataset ready for modeling
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Statistics](https://img.shields.io/badge/Statistical%20Analysis-007F86?style=flat-square)
+![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
 
----
+[![Project files](https://img.shields.io/badge/View%20project%20files-007F86?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1x7tJor3-Yq7WaXwt3NQo1Z4CQPL38-2T?usp=drive_link)
 
-## 🧪 Technologies Used:
-- Python 3
-- pandas, numpy
-- matplotlib, seaborn
+</div>
+
+## Overview
+
+An exploratory data analysis project focused on clinical datasets, with the goal of identifying data quality problems, understanding statistical relationships and preparing structured datasets for downstream predictive or survival modeling.
+
+## Analysis workflow
+
+```mermaid
+flowchart LR
+    A[Clinical dataset] --> B[Data profiling]
+    B --> C[Missing values and outliers]
+    C --> D[Statistical exploration]
+    D --> E[Feature assessment]
+    E --> F[Prepared dataset]
+```
+
+## Methods documented by the project
+
+| Stage | Techniques |
+| :--- | :--- |
+| Data profiling | Descriptive statistics, pandas, Sweetviz |
+| Missing data | Missingness assessment and imputation |
+| Outliers | Interquartile range and visual inspection |
+| Relationships | Correlation analysis and group comparisons |
+| Feature assessment | Chi-square tests, t-tests and correlations |
+| Visualization | Heatmaps, boxplots, scatterplots and HTML profiling reports |
+
+## Project materials
+
+This GitHub repository serves as a **documentation and project index**. The original notebooks, CSV files, reports and visualizations are referenced through the external Google Drive folder, not stored in this repository.
+
+[Open the project materials on Google Drive](https://drive.google.com/drive/folders/1x7tJor3-Yq7WaXwt3NQo1Z4CQPL38-2T?usp=drive_link)
+
+Access may require permission. Only use clinical datasets and reports when you have appropriate authorization.
+
+## Tools
+
+- Python, pandas and NumPy
+- Matplotlib and seaborn
 - Sweetviz
-- Google Colab (.ipynb notebooks)
+- Google Colab and Jupyter notebooks
 
----
+## How to explore the project
 
-## 📂 Structure
-The project is divided into:
+Open the authorized notebooks from the linked folder in Google Colab or Jupyter, review the data profiling and cleaning steps, then follow the analysis sequence documented in the notebooks.
 
+The external files and their execution have not been verified as part of this repository documentation. Exploratory analysis alone does not establish clinical validity or readiness for deployment.
 
----
+## Rights
 
-## ▶️ How to Run
-Open any notebook using Google Colab or Jupyter. Recommended to start with:
+No explicit open-source license is included. Clinical data and external materials remain subject to their respective access and reuse conditions.
 
-
----
-
-## 🔗 Project Files (Google Drive)
-You can access the full project files (notebooks, CSVs, reports, images) via this Google Drive folder:
-
-👉 [Click here to view the project on Google Drive](https://drive.google.com/drive/folders/1x7tJor3-Yq7WaXwt3NQo1Z4CQPL38-2T?usp=drive_link)
-
----
-
-## 📊 Sample Visualizations
-Included in `/Explanations/Plots/` and Sweetviz HTML reports.
-
----
-
-## 📈 Ready for Modeling?
-Absolutely – after the EDA phase, the dataset is clean and statistically validated for next steps like logistic regression or machine learning.
-
----
-
-## 📝 License
-No specific license. Educational and research purposes only.
+[GitHub profile](https://github.com/RaDoN135)
