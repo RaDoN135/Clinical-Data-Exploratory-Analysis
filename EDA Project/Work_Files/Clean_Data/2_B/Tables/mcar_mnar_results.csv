@@ -1,0 +1,45 @@
+,p-value,meaning
+age,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+sex,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+marital_status,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+ses,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+residence_cd,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+residence,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+weigh,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+heigh,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+BMI,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+bp_sys,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+bp_dias,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+bp_cat,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+smoking,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+smoking_status,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+HbA1c,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+glucose,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+creatinin,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+albumin,1.9775375469034516e-14,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+ACR,5.203118242752414e-24,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+cholesterol_total,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+LDL,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+HDL,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+triglycerides,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+TSH,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+gravity_u,5.77890211595707e-41,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+nitrites_u,1.104001192589855e-136,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+leuko_u,2.2620984945662305e-107,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+proteinuria,7.373264341136736e-136,MNAR - Missing Not At Random. Not suitable for KNN Imputation. Consider categorical conversion.
+WBC,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+RBC,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+platelets,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+MCV,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+MPV,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+Charlson,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+framingham_cvd,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+antidiabetics,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+ERD,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+CVD,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+HTN,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+cancer,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+cardiovascular_meds,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+statines,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+immigrant,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.
+dead_5y,1.0,MCAR - Missing Completely At Random. Suitable for KNN Imputation.

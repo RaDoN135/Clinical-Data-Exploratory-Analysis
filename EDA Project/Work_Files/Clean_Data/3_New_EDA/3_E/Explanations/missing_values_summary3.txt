@@ -1,0 +1,8 @@
+Missing values summary by column:
+albumin        1105
+alb24h         6841
+ACR             882
+gravity_u      1879
+nitrites_u     1871
+leuko_u        1862
+proteinuria    1861

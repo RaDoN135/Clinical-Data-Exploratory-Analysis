@@ -1,0 +1,11 @@
+Variable 1,Variable 2,Correlation,P-Value
+sex,heigh,-0.7076239908736017,0.0
+residence_cd,residence,-1.0,0.0
+residence,residence_cd,-1.0,0.0
+weigh,BMI,0.8169976385015649,0.0
+heigh,sex,-0.7076239908736017,0.0
+BMI,weigh,0.8169976385015649,0.0
+HbA1c,glucose,0.7680960538059773,0.0
+glucose,HbA1c,0.7680960538059773,0.0
+cholesterol_total,LDL,0.7956319274826278,0.0
+LDL,cholesterol_total,0.7956319274826278,0.0

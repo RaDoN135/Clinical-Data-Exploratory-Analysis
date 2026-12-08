@@ -1,0 +1,21 @@
+Variable 1,Variable 2,Correlation,P-Value
+sex,RBC,-0.5092784145132188,0.0
+sex,framingham_cvd,-0.4461772399309472,0.0
+bp_sys,bp_dias,0.6493436586470485,0.0
+bp_sys,bp_cat,-0.43594322300250066,0.0
+bp_dias,bp_sys,0.6493436586470485,0.0
+bp_cat,bp_sys,-0.43594322300250066,0.0
+smoking,smoking_status,-0.6242051145352195,0.0
+smoking,framingham_cvd,0.5540314174783237,0.0
+smoking_status,smoking,-0.6242051145352195,0.0
+smoking_status,framingham_cvd,-0.43512753899068735,0.0
+cholesterol_total,triglycerides,0.40283306768940175,0.0
+triglycerides,cholesterol_total,0.40283306768940175,0.0
+TSH,MCV,-0.41208800839179993,0.0
+RBC,sex,-0.5092784145132188,0.0
+MCV,TSH,-0.41208800839179993,0.0
+framingham_cvd,sex,-0.4461772399309472,0.0
+framingham_cvd,smoking,0.5540314174783237,0.0
+framingham_cvd,smoking_status,-0.43512753899068735,0.0
+HTN,cardiovascular_meds,0.42892733015112267,0.0
+cardiovascular_meds,HTN,0.42892733015112267,0.0
